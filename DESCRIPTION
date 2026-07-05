@@ -1,0 +1,32 @@
+Package: senatepyR
+Title: Access Open Data from the Paraguayan Congress
+Version: 0.1.0
+Authors@R: person("Vinicius", "Santos", email = "santos.vinicius18@gmail.com",
+    role = c("aut", "cre"))
+Description: Provides functions to fetch and parse open data published by the
+    Paraguayan Congress ("Congreso Nacional de Paraguay"), including
+    parliamentarians, parliamentary commissions, legislative projects and
+    laws, and plenary sessions across both chambers (Senate and Deputies).
+    Data are retrieved directly from the Congress's public open-data API.
+License: MIT + file LICENSE
+URL: https://github.com/vsntos/senatepyR
+BugReports: https://github.com/vsntos/senatepyR/issues
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Imports:
+    dplyr,
+    httr,
+    httr2,
+    jsonlite,
+    lubridate,
+    magrittr,
+    purrr,
+    rlang,
+    tibble
+Suggests:
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
